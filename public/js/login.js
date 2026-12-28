@@ -36,6 +36,7 @@ form.addEventListener("submit", async (e) => {
     }
 
     // Admins land on the management dashboard, regular users see the slides only
+    //                                   condition ? valueIfTrue : valueIfFalse
     window.location.href = result.role === "admin" ? "/dashboard.html" : "/index.html";
 
   } catch (error) {
